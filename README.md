@@ -37,7 +37,7 @@ https://github.com/sone34222-beep/PyaeSone_NYPSEGCLUB.git
 
 ## References
 
-- **Published Postman API Documentation:** *(https://pyaesone-s-team.docs.buildwithfern.com)*
+- **Published Postman API Documentation:** *https://pyaesone-s-team.docs.buildwithfern.com*
 - **Data.gov.sg Developer Guide:** https://guide.data.gov.sg/
 - **Singapore Public Holidays Dataset Collection:** https://data.gov.sg/collections/691/view
 - **Singapore Public Holidays for 2027:** https://data.gov.sg/datasets/d_0ba69fc6d56717ff0bf8083c6af3bb84/view
