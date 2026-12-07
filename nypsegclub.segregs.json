@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "6b1418a391dbd629bf5d7527"
+  },
+  "attendee": {
+    "$oid": "6b1413a34e67bf27539162d0"
+  },
+  "activityId": {
+    "$oid": "6b140fe12795527f9924fd04"
+  },
+  "registrationDate": {
+    "date": "2026-12-05"
+  },
+  "attendanceStatus": "Pending",
+  "pointsAwarded": 0,
+  "__v": 0
+}]

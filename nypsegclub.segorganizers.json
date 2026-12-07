@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "name": "Ethan Lim",
+  "email": "ethan.lim@example.com",
+  "password": "TestOnly123",
+  "organizerType": "Student",
+  "__v": 0,
+  "token": "f9dd7821222062a015bd389707e6e9fd"
+}]

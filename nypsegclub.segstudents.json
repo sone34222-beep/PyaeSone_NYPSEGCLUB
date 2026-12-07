@@ -1,0 +1,10 @@
+[{
+  "_id": {
+    "$oid": "6b1413a34e67bf27539162d0"
+  },
+  "name": "Daniel Tan",
+  "email": "daniel.tan@example.com",
+  "adminNo": "260123A",
+  "course": "Computer Engineering",
+  "__v": 0
+}]

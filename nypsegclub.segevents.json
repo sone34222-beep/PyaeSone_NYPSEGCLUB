@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "6b1428ec9abbca52c461c40e"
+  },
+  "name": "SEG Freshman Bonding Camp",
+  "category": "Camp",
+  "description": "A two-day bonding camp to help freshmen develop teamwork and leadership skills.",
+  "start": {
+    "date": "2027-01-15",
+    "time": "09:00"
+  },
+  "end": {
+    "date": "2027-01-16",
+    "time": "16:00"
+  },
+  "organizer": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "status": "Upcoming",
+  "capacity": "100",
+  "ccaPoints": 2,
+  "venue": "Multi-Purpose Hall",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1429769abbca52c461c411"
+  },
+  "name": "Introduction to 3D Printing",
+  "category": "Workshop",
+  "description": "A hands-on session introducing students to 3D modelling and printing technologies.",
+  "start": {
+    "date": "2027-02-11",
+    "time": "14:00"
+  },
+  "end": {
+    "date": "2027-02-11",
+    "time": "16:00"
+  },
+  "organizer": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "status": "Upcoming",
+  "capacity": "25",
+  "ccaPoints": 1,
+  "venue": "S457",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b142a1f9abbca52c461c414"
+  },
+  "name": "Relief Art Corner",
+  "category": "Workshop",
+  "description": "A relaxing art session where students can express their creativity through drawing and colouring",
+  "start": {
+    "date": "2027-02-11",
+    "time": "14:00"
+  },
+  "end": {
+    "date": "2027-02-11",
+    "time": "16:00"
+  },
+  "organizer": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "status": "Upcoming",
+  "capacity": "30",
+  "ccaPoints": 0,
+  "venue": "Block A Atrium",
+  "__v": 0
+}]

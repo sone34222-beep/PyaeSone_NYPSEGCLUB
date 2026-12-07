@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "6b1427742444f2bd2becaf5c"
+  },
+  "activityName": "Team Building Challenge",
+  "category": "Camp",
+  "description": "Interactive group activities to develop teamwork and communication skills among freshmen.",
+  "start": {
+    "date": "2027-01-15",
+    "time": "09:00"
+  },
+  "end": {
+    "date": "2027-01-15",
+    "time": "16:00"
+  },
+  "event": {
+    "$oid": "6b142665328231ecf69d0893"
+  },
+  "organizer": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "status": "Upcoming",
+  "capacity": "30",
+  "ccaPoints": "1",
+  "venue": "Multi-Purpose Hall",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b143e8e399fe7bbd1657219"
+  },
+  "activityName": "Tutoring",
+  "category": "workshop",
+  "description": "testing",
+  "start": {
+    "date": "2027-01-15",
+    "time": "09:00"
+  },
+  "end": {
+    "date": "2027-01-15",
+    "time": "16:00"
+  },
+  "event": {
+    "$oid": "6b1429769abbca52c461c411"
+  },
+  "organizer": {
+    "$oid": "6b140619b64bfc44e5718cc9"
+  },
+  "status": "Upcoming",
+  "capacity": "20",
+  "ccaPoints": "1",
+  "venue": "s457",
+  "__v": 0
+}]

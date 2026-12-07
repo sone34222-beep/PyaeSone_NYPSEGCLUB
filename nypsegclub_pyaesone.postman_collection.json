@@ -1,0 +1,574 @@
+{
+  "info": {
+    "_postman_id": "73176361-d58b-4db5-9908-bea2fb096bc6",
+    "name": "nypsegclub_pyaesone",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53327064",
+    "_collection_link": "https://go.postman.co/collection/53327064-73176361-d58b-4db5-9908-bea2fb096bc6?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "addevent",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Tutoring"
+            },
+            {
+              "key": "category",
+              "value": "Workshop"
+            },
+            {
+              "key": "description",
+              "value": "testing"
+            },
+            {
+              "key": "startDate",
+              "value": "2027-02-11"
+            },
+            {
+              "key": "startTime",
+              "value": "15:00"
+            },
+            {
+              "key": "endDate",
+              "value": "2027-02-11"
+            },
+            {
+              "key": "endTime",
+              "value": "16:00"
+            },
+            {
+              "key": "venue",
+              "value": "Block A Atrium"
+            },
+            {
+              "key": "status",
+              "value": "Upcoming"
+            },
+            {
+              "key": "capacity",
+              "value": "30"
+            },
+            {
+              "key": "ccaPoints",
+              "value": "1"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events?token=f9dd7821222062a015bd389707e6e9fd",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "f9dd7821222062a015bd389707e6e9fd"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addOrganizer",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Daniel Tan"
+            },
+            {
+              "key": "email",
+              "value": "daniel.tan@example.com"
+            },
+            {
+              "key": "password",
+              "value": "abc"
+            },
+            {
+              "key": "role",
+              "value": "Advisor"
+            },
+            {
+              "key": "organizerType",
+              "value": "staff"
+            },
+            {
+              "key": "token",
+              "value": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/organizers",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "organizers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addStudent",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Daniel Tan"
+            },
+            {
+              "key": "email",
+              "value": "daniel.tan@example.com"
+            },
+            {
+              "key": "adminNo",
+              "value": "260123A"
+            },
+            {
+              "key": "course",
+              "value": "Computer Engineering"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addReg",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "attendee",
+              "value": "6b1413a34e67bf27539162d0"
+            },
+            {
+              "key": "activityId",
+              "value": "6b140fe12795527f9924fd04"
+            },
+            {
+              "key": "registrationDate[date]",
+              "value": "2026-12-05"
+            },
+            {
+              "key": "attendanceStatus",
+              "value": "Pending"
+            },
+            {
+              "key": "pointsAwarded",
+              "value": "0"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/Reg",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "Reg"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addAct",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "activityName",
+              "value": "Tutoring"
+            },
+            {
+              "key": "category",
+              "value": "workshop"
+            },
+            {
+              "key": "description",
+              "value": "testing"
+            },
+            {
+              "key": "startDate",
+              "value": "2027-01-15"
+            },
+            {
+              "key": "startTime",
+              "value": "09:00"
+            },
+            {
+              "key": "endDate",
+              "value": "2027-01-15"
+            },
+            {
+              "key": "endTime",
+              "value": "16:00"
+            },
+            {
+              "key": "venue",
+              "value": "s457"
+            },
+            {
+              "key": "status",
+              "value": "Upcoming"
+            },
+            {
+              "key": "capacity",
+              "value": "20"
+            },
+            {
+              "key": "ccaPoints",
+              "value": "1"
+            },
+            {
+              "key": "event",
+              "value": "6b1429769abbca52c461c411"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/addAct?token=f9dd7821222062a015bd389707e6e9fd",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "addAct"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "f9dd7821222062a015bd389707e6e9fd"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "SearchEvent",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "category",
+              "value": "Camp"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events/search",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getStudent",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "start[date]",
+              "value": "2027-01-15"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/students/Adminno/:Adminno",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "students",
+            "Adminno",
+            ":Adminno"
+          ],
+          "variable": [
+            {
+              "key": "Adminno",
+              "value": "260123A"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update event",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Relief Art Corner"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events/6b142a1f9abbca52c461c414?token=f9dd7821222062a015bd389707e6e9fd",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "6b142a1f9abbca52c461c414"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "f9dd7821222062a015bd389707e6e9fd"
+            },
+            {
+              "key": "",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete event",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events?id=6b142a1f9abbca52c461c414",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events"
+          ],
+          "query": [
+            {
+              "key": "id",
+              "value": "6b142a1f9abbca52c461c414"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "orgLogin",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "ethan.lim@example.com"
+            },
+            {
+              "key": "password",
+              "value": "TestOnly123"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/organizers/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "organizers",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "orgLogout",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "email",
+              "value": "ethan.lim@example.com"
+            },
+            {
+              "key": "password",
+              "value": "TestOnly123"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/organizers/logout",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "organizers",
+            "logout"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getcca",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "start[date]",
+              "value": "2027-01-15",
+              "disabled": true
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events/points/:value",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "points",
+            ":value"
+          ],
+          "variable": [
+            {
+              "key": "value",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAct",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "eventId",
+              "value": "6b1429769abbca52c461c411"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/acty/get",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "acty",
+            "get"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
