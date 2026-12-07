@@ -1,0 +1,578 @@
+{
+  "info": {
+    "title": "nypsegclub_pyaesone",
+    "version": "1.0.0",
+    "description": "## Overview\n\nAPI requests for managing a school club's events, organizers, students, and activities (NYP SEG Club). The collection covers organizer authentication, event management, and student participation.\n\n## Contents\n\n- **Authentication**: `orgLogin` and `orgLogout` start and end an organizer session.\n    \n- **Organizers**: `addOrganizer` registers a new event organizer.\n    \n- **Events**: `addevent`, `SearchEvent`, `update event` and `delete event` create, search, modify and remove events.\n    \n- **Students**: `addStudent` and `getStudent` register and retrieve student records.\n    \n- **Registrations**: `addReg` registers students for events.\n    \n- **Activities and CCAs**: `addAct`, `getAct` and `getcca` create and retrieve activities and co-curricular activities.\n    \n\n## Usage\n\nLog in with `orgLogin` first, because organizer actions may require an authenticated session. Then run the requests for the resource you need. Log out with `orgLogout` when finished."
+  },
+  "paths": {
+    "/api/Reg": {
+      "post": {
+        "summary": "addReg",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiReg",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "attendee",
+                  "activityId",
+                  "registrationDate[date]",
+                  "attendanceStatus",
+                  "pointsAwarded"
+                ],
+                "properties": {
+                  "attendee": {
+                    "type": "string"
+                  },
+                  "activityId": {
+                    "type": "string"
+                  },
+                  "pointsAwarded": {
+                    "type": "string"
+                  },
+                  "attendanceStatus": {
+                    "type": "string"
+                  },
+                  "registrationDate[date]": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "addReg"
+      }
+    },
+    "/api/addAct": {
+      "post": {
+        "summary": "addAct",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "query",
+            "name": "token",
+            "schema": {
+              "type": "string"
+            },
+            "example": "f9dd7821222062a015bd389707e6e9fd"
+          }
+        ],
+        "operationId": "postApiAddact",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "activityName",
+                  "category",
+                  "description",
+                  "startDate",
+                  "startTime",
+                  "endDate",
+                  "endTime",
+                  "venue",
+                  "status",
+                  "capacity",
+                  "ccaPoints",
+                  "event"
+                ],
+                "properties": {
+                  "event": {
+                    "type": "string"
+                  },
+                  "venue": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "endDate": {
+                    "type": "string"
+                  },
+                  "endTime": {
+                    "type": "string"
+                  },
+                  "capacity": {
+                    "type": "string"
+                  },
+                  "category": {
+                    "type": "string"
+                  },
+                  "ccaPoints": {
+                    "type": "string"
+                  },
+                  "startDate": {
+                    "type": "string"
+                  },
+                  "startTime": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "activityName": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "addAct"
+      }
+    },
+    "/api/events": {
+      "post": {
+        "summary": "addevent",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "query",
+            "name": "token",
+            "schema": {
+              "type": "string"
+            },
+            "example": "f9dd7821222062a015bd389707e6e9fd"
+          }
+        ],
+        "operationId": "postApiEvents",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "category",
+                  "description",
+                  "startDate",
+                  "startTime",
+                  "endDate",
+                  "endTime",
+                  "venue",
+                  "status",
+                  "capacity",
+                  "ccaPoints"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "venue": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "endDate": {
+                    "type": "string"
+                  },
+                  "endTime": {
+                    "type": "string"
+                  },
+                  "capacity": {
+                    "type": "string"
+                  },
+                  "category": {
+                    "type": "string"
+                  },
+                  "ccaPoints": {
+                    "type": "string"
+                  },
+                  "startDate": {
+                    "type": "string"
+                  },
+                  "startTime": {
+                    "type": "string"
+                  },
+                  "description": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "addevent"
+      },
+      "delete": {
+        "summary": "delete event",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "query",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "6b142a1f9abbca52c461c414"
+          }
+        ],
+        "operationId": "deleteApiEvents",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "delete event"
+      }
+    },
+    "/api/acty/get": {
+      "get": {
+        "summary": "getAct",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "getApiActyGet",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "eventId"
+                ],
+                "properties": {
+                  "eventId": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "getAct"
+      }
+    },
+    "/api/students": {
+      "post": {
+        "summary": "addStudent",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiStudents",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "adminNo",
+                  "course"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "email": {
+                    "type": "string"
+                  },
+                  "course": {
+                    "type": "string"
+                  },
+                  "adminNo": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "addStudent"
+      }
+    },
+    "/api/organizers": {
+      "post": {
+        "summary": "addOrganizer",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiOrganizers",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "email",
+                  "password",
+                  "role",
+                  "organizerType",
+                  "token"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "role": {
+                    "type": "string"
+                  },
+                  "email": {
+                    "type": "string"
+                  },
+                  "token": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "organizerType": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "addOrganizer"
+      }
+    },
+    "/api/events/search": {
+      "post": {
+        "summary": "SearchEvent",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiEventsSearch",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "category"
+                ],
+                "properties": {
+                  "category": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "SearchEvent"
+      }
+    },
+    "/api/organizers/login": {
+      "post": {
+        "summary": "orgLogin",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiOrganizersLogin",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "orgLogin"
+      }
+    },
+    "/api/organizers/logout": {
+      "post": {
+        "summary": "orgLogout",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postApiOrganizersLogout",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "orgLogout"
+      }
+    },
+    "/api/events/points/{value}": {
+      "get": {
+        "summary": "getcca",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "value",
+            "schema": {
+              "type": "string"
+            },
+            "example": "1",
+            "required": true
+          }
+        ],
+        "operationId": "getApiEventsPointsValue",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "getcca"
+      }
+    },
+    "/api/students/Adminno/{Adminno}": {
+      "get": {
+        "summary": "getStudent",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "Adminno",
+            "schema": {
+              "type": "string"
+            },
+            "example": "260123A",
+            "required": true
+          }
+        ],
+        "operationId": "getApiStudentsAdminnoAdminno",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "start[date]"
+                ],
+                "properties": {
+                  "start[date]": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "getStudent"
+      }
+    },
+    "/api/events/6b142a1f9abbca52c461c414": {
+      "put": {
+        "summary": "update event",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "query",
+            "name": "token",
+            "schema": {
+              "type": "string"
+            },
+            "example": "f9dd7821222062a015bd389707e6e9fd"
+          }
+        ],
+        "operationId": "putApiEvents6b142a1f9abbca52c461c414",
+        "requestBody": {
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "update event"
+      }
+    }
+  },
+  "openapi": "3.1.0",
+  "servers": [
+    {
+      "url": "http://localhost:3000"
+    }
+  ]
+}

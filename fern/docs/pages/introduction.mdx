@@ -1,0 +1,26 @@
+---
+title: Introduction
+---
+
+## Overview
+
+API requests for managing a school club's events, organizers, students, and activities (NYP SEG Club). The collection covers organizer authentication, event management, and student participation.
+
+## Contents
+
+- **Authentication**: `orgLogin` and `orgLogout` start and end an organizer session.
+    
+- **Organizers**: `addOrganizer` registers a new event organizer.
+    
+- **Events**: `addevent`, `SearchEvent`, `update event` and `delete event` create, search, modify and remove events.
+    
+- **Students**: `addStudent` and `getStudent` register and retrieve student records.
+    
+- **Registrations**: `addReg` registers students for events.
+    
+- **Activities and CCAs**: `addAct`, `getAct` and `getcca` create and retrieve activities and co-curricular activities.
+    
+
+## Usage
+
+Log in with `orgLogin` first, because organizer actions may require an authenticated session. Then run the requests for the resource you need. Log out with `orgLogout` when finished.
